@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WealthHome</title>
+ <link rel="stylesheet" href="assets/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar navbar-expand-lg wh-navbar fixed-top justify-content-center">
+    <div class="container ">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="images/logo.png" alt="logo" class="wh-logo-icon"/>
+      </a>
+      <button class="navbar-toggler wh-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#whNav">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="whNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link wh-nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link wh-nav-link" href="#">Rent</a></li>
+          <li class="nav-item"><a class="nav-link wh-nav-link" href="#">Sall</a></li>
+          <li class="nav-item"><a class="nav-link wh-nav-link" href="#">Buy</a></li>
+          <li class="nav-item"><a class="nav-link wh-nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link wh-nav-link" href="#">Login</a></li>
+          <li class="nav-item ms-lg-2">
+            <a href="#" class="btn wh-btn-primary">Get Started</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="wh-hero">
+    <div class="wh-hero-overlay"></div>
+    <div class="container-fluid px-3 px-lg-5 h-100 align-items-center">
+      <div class="row h-100 align-items-center px-lg-5">
+        <div class="col-12 col-lg-7 wh-hero-content">
+          <h1 class="wh-hero-title">Find a place where <br class="d-none d-lg-block"/> you can be yourself.</h1>
+          <p class="wh-hero-sub">If you're looking for a place where you can be yourself, don't give up. Keep searching until you find a place that feels like home.</p>
+
+          <!-- Search Form -->
+          <div class="wh-search-form">
+
+  <div class="row g-0 align-items-center">
+
+    <!-- Want To -->
+    <div class="col-12 col-lg-3">
+      <div class="wh-search-item">
+        <div>
+          <span class="wh-field-label">Want To</span>
+          <span class="wh-field-val">Buy</span>
+        </div>
+
+        <i class="fa-solid fa-r wh-search-icon"></i>
+      </div>
+    </div>
+
+    <!-- Property Type -->
+    <div class="col-12 col-lg-3">
+      <div class="wh-search-item">
+        <div>
+          <span class="wh-field-label">Property Type</span>
+          <span class="wh-field-val text-muted-custom">Any</span>
+        </div>
+
+        <i class="fa-solid fa-warehouse wh-search-icon"></i>
+      </div>
+    </div>
+
+    <!-- Location -->
+    <div class="col-12 col-lg-4">
+      <div class="wh-search-item">
+        <div>
+          <span class="wh-field-label">Location</span>
+          <span class="wh-field-val text-muted-custom">
+            Street, City, Zip...
+          </span>
+        </div>
+
+        <i class="fa-solid fa-location-dot wh-search-icon"></i>
+      </div>
+    </div>
+
+    <!-- Search Button -->
+    <div class="col-12 col-lg-2">
+      <button class="wh-search-btn ">
+        <i class="fa-solid fa-magnifying-glass me-2"></i>
+        Search
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+      </div>
+      </div>
+    </div>
+  </section>
+ <!-- ═══════════ BEST HOME / PROPERTY LISTINGS ═══════════ -->
+  <section class="wh-section wh-listings-section">
+    <div class="container-fluid px-3 px-lg-5">
+      <div class="d-flex justify-content-between align-items-start mb-4">
+        <div>
+          <h2 class="wh-section-title">Best home in your city</h2>
+          <p class="wh-section-sub">Lorem ipsum dolor sit amet consectetur. In quisque scelerisque eget id facilisis. Aliquam in libero egestas at.</p>
+        </div>
+        <a href="#" class="wh-explore-btn d-none d-lg-inline-flex">
+          Explore more <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+        </a>
+      </div>
+      <a href="#" class="wh-explore-btn d-inline-flex d-lg-none mb-4">
+        Explore more <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+      </a>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-prop-card">
+          <div class="wh-prop-img-wrap">
+           <input type="checkbox" id="fav1" class="wh-fav-check">
+            <label for="fav1" class="wh-fav-btn">
+             <i class="fa-solid fa-heart"></i>
+  </label>
+  <img src="images/property-1.jpg" alt="property" class="wh-prop-img"/>
+  <span class="wh-badge-new">New</span>
+            </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$710.68</p>
+              <p class="wh-prop-name">COVA Home Realty</p>
+              <p class="wh-prop-addr">1901 Thornridge Cir. Shiloh, Hawaii 81063</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 3 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1430 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-prop-card">
+            <div class="wh-prop-img-wrap">
+              <input type="checkbox" id="fav2" class="wh-fav-check">
+              <label for="fav2" class="wh-fav-btn">
+                <i class="fa-solid fa-heart"></i>
+              </label>
+              <img src="images/property-2.jpg" alt="property" class="wh-prop-img"/>
+              <span class="wh-badge-new">New</span>
+              </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$630.44</p>
+              <p class="wh-prop-name">Exit Realty</p>
+              <p class="wh-prop-addr">2972 Westheimer Rd. Santa Ana, Illinois 85486</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 5 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 4 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1630 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-prop-card">
+            <div class="wh-prop-img-wrap">
+            <input type="checkbox" id="fav3" class="wh-fav-check">
+            <label for="fav3" class="wh-fav-btn">
+              <i class="fa-solid fa-heart"></i>
+            </label>
+            <img src="images/property-3.jpg" alt="property" class="wh-prop-img"/>
+            <span class="wh-badge-new">New</span>
+          </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$475.22</p>
+              <p class="wh-prop-name">The Real Estate Group</p>
+              <p class="wh-prop-addr">2118 Thornridge Cir. Syracuse, Connecticut 35624</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 8 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 5 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1240 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+        <div class="wh-prop-card">
+            <div class="wh-prop-img-wrap">
+                  <input type="checkbox" id="fav4" class="wh-fav-check">
+                  <label for="fav4" class="wh-fav-btn">
+                    <i class="fa-solid fa-heart"></i>
+                  </label>
+                  <img src="images/property-4.jpg" alt="property" class="wh-prop-img"/>
+                  <span class="wh-badge-new">New</span>
+                </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$576.28</p>
+              <p class="wh-prop-name">757 Realty</p>
+              <p class="wh-prop-addr">4140 Parker Rd. Allentown, New Mexico 31134</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 6 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 6 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1260 sqft</span>
+              </div>
+            </div>
+            </div>
+          </div>
+        <!-- Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-prop-card">
+          <div class="wh-prop-img-wrap">
+          <input type="checkbox" id="fav5" class="wh-fav-check">
+          <label for="fav5" class="wh-fav-btn">
+            <i class="fa-solid fa-heart"></i>
+          </label>
+          <img src="images/property-5.jpg" alt="property" class="wh-prop-img"/>
+          <span class="wh-badge-new">New</span>
+        </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$473.85</p>
+              <p class="wh-prop-name">Beach Pros Realty Inc.</p>
+              <p class="wh-prop-addr">2715 Ash Dr. San Jose, South Dakota 83475</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 10 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 8 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 2350 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-prop-card">
+            <div class="wh-prop-img-wrap">
+            <input type="checkbox" id="fav6" class="wh-fav-check">
+            <label for="fav6" class="wh-fav-btn">
+              <i class="fa-solid fa-heart"></i>
+            </label>
+            <img src="images/property-6.jpg" alt="property" class="wh-prop-img"/>
+            <span class="wh-badge-new">New</span>
+          </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$105.55</p>
+              <p class="wh-prop-name">Keller Williams Elite Town Center</p>
+              <p class="wh-prop-addr">3517 W. Gray St. Utica, Pennsylvania 57867</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 8 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 8 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1950 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 7 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-prop-card">
+            <div class="wh-prop-img-wrap">
+            <input type="checkbox" id="fav7" class="wh-fav-check">
+            <label for="fav7" class="wh-fav-btn">
+              <i class="fa-solid fa-heart"></i>
+            </label>
+            <img src="images/property-7.jpg" alt="property" class="wh-prop-img"/>
+            <span class="wh-badge-new">New</span>
+          </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$739.65</p>
+              <p class="wh-prop-name">All Pros Real Estate</p>
+              <p class="wh-prop-addr">8502 Preston Rd. Inglewood, Maine 98380</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 4 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 4 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1580 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+                             <!-- Card 8 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="wh-prop-card">
+            <div class="wh-prop-img-wrap">
+              <div class="wh-prop-img-wrap">
+              <input type="checkbox" id="fav8" class="wh-fav-check">
+              <label for="fav8" class="wh-fav-btn">
+                <i class="fa-solid fa-heart"></i>
+              </label>
+              <img src="images/property-8.jpg" alt="property" class="wh-prop-img"/>
+              <span class="wh-badge-new">New</span>
+            </div>
+            <div class="wh-prop-body">
+              <p class="wh-prop-price">$948.55</p>
+              <p class="wh-prop-name">FIT Realty</p>
+              <p class="wh-prop-addr">4517 Washington Ave. Manchester, Kentucky 39495</p>
+              <div class="wh-prop-divider"></div>
+              <div class="wh-prop-meta">
+                <span><i class="fa-solid fa-bed"></i> 3 Bed</span>
+                <span><i class="fa-solid fa-bath"></i> 2 Bath</span>
+                <span><i class="fa-solid fa-expand"></i> 1120 sqft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ RENOVATION 1 ═══════════ -->
+  <section class="wh-section wh-reno-section">
+    <div class="container-fluid px-3 px-lg-5">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6 order-2 order-lg-1">
+          <h2 class="wh-reno-title">We Specialize In Quality Home Renovations</h2>
+          <p class="wh-reno-desc">Looking to renovate your home to reflect your style and personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you'll love. From design to execution.</p>
+          <ul class="wh-checklist">
+            <li><i class="fa-regular fa-circle-check"></i> Smart Home</li>
+            <li><i class="fa-regular fa-circle-check"></i> Beautiful Scene Around</li>
+            <li><i class="fa-regular fa-circle-check"></i> Exceptional lifestyle</li>
+            <li><i class="fa-regular fa-circle-check"></i> Complete 24/7 Security</li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-6 order-1 order-lg-2">
+          <img src="images/feature-banner-1.jpg" alt="renovation" class="wh-reno-img"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ RENOVATION 2 ═══════════ -->
+  <section class="wh-section wh-reno-section">
+    <div class="container-fluid px-3 px-lg-5">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-6">
+          <img src="images/feature-banner-2.jpg" alt="historic renovation" class="wh-reno-img"/>
+        </div>
+        <div class="col-12 col-lg-6">
+          <h2 class="wh-reno-title">We Are Experts In Historic Home Renovations</h2>
+          <p class="wh-reno-desc">Looking to renovate your home to reflect your style and personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you'll love. From design to execution.</p>
+         <ul class="wh-checklist">
+            <li><i class="fa-regular fa-circle-check"></i> Smart Home</li>
+            <li><i class="fa-regular fa-circle-check"></i> Beautiful Scene Around</li>
+            <li><i class="fa-regular fa-circle-check"></i> Exceptional lifestyle</li>
+            <li><i class="fa-regular fa-circle-check"></i> Complete 24/7 Security</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ OUR CUSTOMERS ═══════════ -->
+  <section class="wh-section wh-customers-section">
+    <div class="container-fluid px-3 px-lg-5">
+      <div class="row align-items-center g-5">
+        <!-- Video -->
+        <div class="col-12 ">
+          <div class="wh-video-wrap">
+            <img src="images/video-card.jpg" alt="video thumb" class="wh-video-thumb"/>
+            <div class="wh-play-btn">
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+        </div>
+        <!-- Text -->
+        <div class="col-12 ">
+          <p class="wh-customers-tag">Our Customers</p>
+          <h2 class="wh-reno-title">We Help 1000+ Family Find Their True Home</h2>
+          <div class="wh-avatars-row row">
+            <div class="wh-avatars">
+              <div class="col-6">
+              <img src="images/avatar-1.jpg" alt=""/> <br>
+              <img src="images/avatar-2.jpg" alt=""/> <br>
+              <img src="images/avatar-3.jpg" alt=""/> <br>
+              <div class="wh-avatar-count"> <img src="images/avatar-4.jpg" alt=""/> 99+</div>
+              </div>
+            </div>
+          <div class="col-6">
+          <a href="#" class="wh-explore-btn mt-4 d-inline-flex">
+            View All Stories <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+          </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ TESTIMONIALS ═══════════ -->
+  <section class="wh-section wh-testi-section">
+    <div class="container-fluid px-3 px-lg-5">
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-testi-card">
+            <img src="images/story-1.jpg" alt="family" class="wh-testi-img"/>
+            <div class="wh-testi-overlay">
+              <div class="wh-testi-bottom">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <p class="wh-testi-name">Chris Traeger</p>
+                    <div class="wh-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star-half-stroke"></i>
+                      <span class="wh-rating">5.0</span>
+                    </div>
+                  </div>
+                  <img src="images/story-avatar-1.jpg" class="wh-testi-avatar" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-testi-card">
+            <img src="images/story-2.jpg" alt="family" class="wh-testi-img"/>
+            <div class="wh-testi-overlay">
+              <div class="wh-testi-bottom">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <p class="wh-testi-name">Duke Silver</p>
+                    <div class="wh-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star-half-stroke"></i>
+                      <span class="wh-rating">5.0</span>
+                    </div>
+                  </div>
+                  <img src="images/story-avatar-2.jpg" class="wh-testi-avatar" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-testi-card">
+            <img src="images/story-3.jpg" alt="family" class="wh-testi-img"/>
+            <div class="wh-testi-overlay">
+              <div class="wh-testi-bottom">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <p class="wh-testi-name">Tsukasa Aoir</p>
+                    <div class="wh-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <span class="wh-rating">5.0</span>
+                    </div>
+                  </div>
+                  <img src="images/story-avatar-3.jpg" class="wh-testi-avatar" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-testi-card">
+            <img src="images/story-4.jpg" alt="family" class="wh-testi-img"/>
+            <div class="wh-testi-overlay">
+              <div class="wh-testi-bottom">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <p class="wh-testi-name">Freida Varnes</p>
+                    <div class="wh-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <span class="wh-rating">5.0</span>
+                    </div>
+                  </div>
+                  <img src="images/story-avatar-4.jpg" class="wh-testi-avatar" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-testi-card">
+            <img src="images/story-5.jpg" alt="family" class="wh-testi-img"/>
+            <div class="wh-testi-overlay">
+              <div class="wh-testi-bottom">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <p class="wh-testi-name">Carl Lorthner</p>
+                    <div class="wh-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star-half-stroke"></i>
+                      <span class="wh-rating">5.0</span>
+                    </div>
+                  </div>
+                  <img src="images/story-avatar-5.jpg" class="wh-testi-avatar" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="wh-testi-card">
+            <img src="images/story-6.jpg" alt="couple" class="wh-testi-img"/>
+            <div class="wh-testi-overlay">
+              <div class="wh-testi-bottom">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <p class="wh-testi-name">Marci Senter</p>
+                    <div class="wh-stars">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star-half-stroke"></i>
+                      <span class="wh-rating">5.0</span>
+                    </div>
+                  </div>
+                  <img src="images/story-avatar-6.jpg" class="wh-testi-avatar" alt=""/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="wh-footer">
+    <div class="container-fluid px-3 px-lg-5">
+      <div class="row g-5 wh-footer-top">
+        <!-- Brand -->
+        <div class="col-12 col-lg-4">
+          <a href="#" class="d-flex align-items-center gap-2 mb-3 text-decoration-none">
+            <img src="images/logo.png" alt="logo"/>
+            <span class="wh-brand-text">wealthome</span>
+          </a>
+          <p class="wh-footer-desc">Lorem ipsum dolor sit amet consectetur. Non bibendum sit non congue pharetra pulvinar leo. Sed ut amet ipsum.</p>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h6 class="wh-footer-heading">Quick link</h6>
+          <ul class="wh-footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Buy</a></li>
+            <li><a href="#">Sell</a></li>
+            <li><a href="#">Rent</a></li>
+          </ul>
+        </div>
+        <!-- Support -->
+        <div class="col-6 col-lg-2">
+          <h6 class="wh-footer-heading">Support</h6>
+          <ul class="wh-footer-links">
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <!-- Get in touch -->
+        <div class="col-12 col-lg-3">
+          <h6 class="wh-footer-heading">Get in touch</h6>
+          <ul class="wh-footer-links">
+            <li><a href="mailto:hello@wealthome.com">hello@wealthome.com</a></li>
+            <li>4140 Parker Rd. Allentown, New Mexico 31134</li>
+          </ul>
+          <div class="wh-social mt-3">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="wh-footer-bottom">
+        <p class="mb-0">Copyright 2026 Donia Afify</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
